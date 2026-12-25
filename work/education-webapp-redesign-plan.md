@@ -50,10 +50,10 @@ AppProvider
 
 ## 2026-08-30 스킬·규칙 재확인
 
-- `education-webapp-redesign`: `/Users/kimhongnyeon/.codex/skills/education-webapp-redesign/SKILL.md`와 `references/asset-safety.md`를 다시 읽고, 본 계획과 자산 경계를 현재 구현에 적용했습니다.
-- `impeccable`: `/Users/kimhongnyeon/.agents/skills/impeccable/SKILL.md` 및 `reference/init.md`, `reference/new-work.md`, `reference/craft-floor.md`, `reference/operate.md`를 2026-08-30 12:49 KST에 읽었습니다. 기존 `design-system/MASTER.md`가 시각 기준을 이미 정하므로 새 시각 세계를 만들지 않고, 변경 UI에 `detect.mjs --json`을 한 번 실행했습니다.
-- `redesign-existing-projects`: `/Users/kimhongnyeon/.agents/skills/redesign-existing-projects/SKILL.md`를 2026-08-30 12:49 KST에 읽고 기존 Vite·React 구조를 보존하는 표적 보완 원칙을 적용했습니다.
-- `imagegen`: `/Users/kimhongnyeon/.codex/skills/imagegen/SKILL.md`를 읽었습니다. 현재 화면에는 장식·사실 이미지가 필요하지 않아 생성하지 않았고, `work/education-webapp-redesign-assets.md`에 기록했습니다.
+- `education-webapp-redesign`: `~/.codex/skills/education-webapp-redesign/SKILL.md`와 `references/asset-safety.md`를 다시 읽고, 본 계획과 자산 경계를 현재 구현에 적용했습니다.
+- `impeccable`: `~/.agents/skills/impeccable/SKILL.md` 및 `reference/init.md`, `reference/new-work.md`, `reference/craft-floor.md`, `reference/operate.md`를 2026-08-30 12:49 KST에 읽었습니다. 기존 `design-system/MASTER.md`가 시각 기준을 이미 정하므로 새 시각 세계를 만들지 않고, 변경 UI에 `detect.mjs --json`을 한 번 실행했습니다.
+- `redesign-existing-projects`: `~/.agents/skills/redesign-existing-projects/SKILL.md`를 2026-08-30 12:49 KST에 읽고 기존 Vite·React 구조를 보존하는 표적 보완 원칙을 적용했습니다.
+- `imagegen`: `~/.codex/skills/imagegen/SKILL.md`를 읽었습니다. 현재 화면에는 장식·사실 이미지가 필요하지 않아 생성하지 않았고, `work/education-webapp-redesign-assets.md`에 기록했습니다.
 - `ui-ux-pro-max`: 현재 세션의 사용 가능한 스킬 목록에 정확한 이름으로 제공되지 않아 사용하지 않았습니다. 대체로 `design-system/MASTER.md`와 `impeccable` 품질 기준을 사용했으며, 이름이 비슷한 다른 스킬을 해당 스킬로 주장하지 않습니다.
 - 제품 진실은 새 `PRODUCT.md`에 저장소 근거와 추론을 구분해 기록했습니다. `DESIGN.md`는 만들지 않았고, 기존 `design-system/MASTER.md`를 프로젝트 시각 권위로 유지합니다.
 

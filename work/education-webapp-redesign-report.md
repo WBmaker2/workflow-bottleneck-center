@@ -104,9 +104,9 @@ Playwright 브라우저 세션에서 실제 화면을 확인했습니다.
 
 ## 지원 도구·자산 경계
 
-- `education-webapp-redesign`과 `impeccable`은 2026-08-30 재검토에서 다시 읽었습니다. `redesign-existing-projects`도 사용 가능한 경로(`/Users/kimhongnyeon/.agents/skills/redesign-existing-projects/SKILL.md`)를 읽고 기존 구조를 보존하는 표적 보완에 적용했습니다.
+- `education-webapp-redesign`과 `impeccable`은 2026-08-30 재검토에서 다시 읽었습니다. `redesign-existing-projects`도 사용 가능한 경로(`~/.agents/skills/redesign-existing-projects/SKILL.md`)를 읽고 기존 구조를 보존하는 표적 보완에 적용했습니다.
 - `ui-ux-pro-max`는 현재 세션의 사용 가능한 스킬 목록에 정확한 이름으로 제공되지 않아 호출하지 않았습니다. 이름이 비슷한 스킬을 해당 도구로 주장하지 않고 `design-system/MASTER.md`와 `impeccable` 기준을 사용했습니다.
-- `imagegen`(`/Users/kimhongnyeon/.codex/skills/imagegen/SKILL.md`)은 읽었지만 새 일반 장식 이미지가 필요하지 않아 실행하지 않았습니다. 앱에는 기존 `public/favicon.svg`와 데이터 기반 관계 SVG만 사용하며 원본 사실·정체성·증거 자산을 교체하지 않았습니다. 상세 내용은 `work/education-webapp-redesign-assets.md`에 기록했습니다.
+- `imagegen`(`~/.codex/skills/imagegen/SKILL.md`)은 읽었지만 새 일반 장식 이미지가 필요하지 않아 실행하지 않았습니다. 앱에는 기존 `public/favicon.svg`와 데이터 기반 관계 SVG만 사용하며 원본 사실·정체성·증거 자산을 교체하지 않았습니다. 상세 내용은 `work/education-webapp-redesign-assets.md`에 기록했습니다.
 
 ## 2026-08-30 후속 보완
 

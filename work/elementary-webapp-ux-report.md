@@ -87,7 +87,7 @@
 
 ### Playwright E2E 상태
 
-`npm run test:e2e`는 build까지 성공했으나 Playwright Chromium 실행 파일(`/Users/kimhongnyeon/Library/Caches/ms-playwright/chromium_headless_shell-1234/...`)이 없어 45개 중 39개가 동일 환경 오류로 중단되고 6개만 실행되었습니다. 이는 제품 실패가 아니라 브라우저 런타임 부재이며, full E2E는 `blocked`로 남깁니다. 설치·다운로드는 이 작업에서 실행하지 않았습니다.
+`npm run test:e2e`는 build까지 성공했으나 Playwright Chromium 실행 파일(`~/Library/Caches/ms-playwright/chromium_headless_shell-1234/...`)이 없어 45개 중 39개가 동일 환경 오류로 중단되고 6개만 실행되었습니다. 이는 제품 실패가 아니라 브라우저 런타임 부재이며, full E2E는 `blocked`로 남깁니다. 설치·다운로드는 이 작업에서 실행하지 않았습니다.
 
 ## 100점 수용 점수
 

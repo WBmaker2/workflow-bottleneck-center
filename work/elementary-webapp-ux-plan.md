@@ -214,7 +214,7 @@ e2e/learner-improvements.spec.ts               # 375px·키보드 동일 경로 
 1. [x] `npm run lint`, `npm run typecheck`, `npm test`, `npm run check:file-length`, `npm run build`를 실행해 회귀가 없음을 확인했습니다.
 2. [x] `npm run verify`를 실행해 통합 게이트를 통과했습니다.
 3. [ ] `npm run test:e2e`를 실행했지만 Playwright Chromium 실행 파일이 없어 45개 중 39개가 환경 오류로 중단되었습니다. 브라우저 fallback 증거는 별도로 기록했습니다.
-4. [x] 변경 UI에 `node /Users/kimhongnyeon/.agents/skills/impeccable/scripts/detect.mjs --json src/App.tsx src/components src/features src/styles`를 한 번 실행하고 3개 경고를 inset shadow로 일괄 보완했습니다. detector는 반복 실행하지 않았습니다.
+4. [x] 변경 UI에 `node ~/.agents/skills/impeccable/scripts/detect.mjs --json src/App.tsx src/components src/features src/styles`를 한 번 실행하고 3개 경고를 inset shadow로 일괄 보완했습니다. detector는 반복 실행하지 않았습니다.
 5. [x] in-app browser에서 같은 과학 전시판 시작·관계 경로를 다시 실행해 CTA y, 카드 높이, 관계 반복 연결, overflow, title/lang, 오류 포커스를 확인했습니다.
 6. [x] 자동 검사와 별개로 실제 학생·교사·VoiceOver 검증은 “실행하지 않음”으로 최종 보고합니다.
 

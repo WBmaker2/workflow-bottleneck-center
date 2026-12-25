@@ -114,9 +114,9 @@
 | 지원 도구 | 상태 | 이번 후속 감사에서의 처리 |
 |---|---|---|
 | `education-webapp-redesign` | 사용 가능 | 본 스킬과 자산 안전 참조를 다시 읽고 규칙·계획·자산 경계를 대조했습니다. |
-| `impeccable` | 사용 가능 | `/Users/kimhongnyeon/.agents/skills/impeccable/`의 초기화·신규 작업·craft floor·operate 참조를 읽고 `scripts/detect.mjs --json`을 변경 UI에 한 번 실행했습니다. |
-| `redesign-existing-projects` | 사용 가능 | `/Users/kimhongnyeon/.agents/skills/redesign-existing-projects/SKILL.md`를 읽고 기존 Vite·React 구조를 보존한 표적 수정만 적용했습니다. |
-| `imagegen` | 사용 가능 | `/Users/kimhongnyeon/.codex/skills/imagegen/SKILL.md`를 읽었지만 새 이미지가 필요하지 않아 실행하지 않았습니다. |
+| `impeccable` | 사용 가능 | `~/.agents/skills/impeccable/`의 초기화·신규 작업·craft floor·operate 참조를 읽고 `scripts/detect.mjs --json`을 변경 UI에 한 번 실행했습니다. |
+| `redesign-existing-projects` | 사용 가능 | `~/.agents/skills/redesign-existing-projects/SKILL.md`를 읽고 기존 Vite·React 구조를 보존한 표적 수정만 적용했습니다. |
+| `imagegen` | 사용 가능 | `~/.codex/skills/imagegen/SKILL.md`를 읽었지만 새 이미지가 필요하지 않아 실행하지 않았습니다. |
 | `ui-ux-pro-max` | 현재 세션에 정확한 이름으로 없음 | 호출하지 않았으며 `design-system/MASTER.md`와 `impeccable` 기준으로 대체했습니다. |
 
 ### 탐지 결과와 보완
